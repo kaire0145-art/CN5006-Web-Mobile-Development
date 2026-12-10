@@ -1,0 +1,21 @@
+# Dependencies
+**/node_modules/
+
+# Environment variables and secrets
+**/.env
+**/.env.*
+!**/.env.example
+
+# Build files
+**/dist/
+**/build/
+
+# Mac system files
+.DS_Store
+
+# Logs
+*.log
+
+# Git repository backups
+.git-backup-before-repair/
+.git-corrupt-before-clean-rebuild/

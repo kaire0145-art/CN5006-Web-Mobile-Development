@@ -1,0 +1,17 @@
+{
+  "name": "onlinelibrary-backend",
+  "version": "1.0.0",
+  "description": "Online Library Management System Backend",
+  "type": "module",
+  "main": "Server.js",
+  "scripts": {
+    "start": "node Server.js",
+    "dev": "node --watch Server.js"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "dotenv": "^17.2.3",
+    "express": "^5.1.0",
+    "mongoose": "^8.19.1"
+  }
+}
